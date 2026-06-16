@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - MegaMall</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+header{
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-size:45px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+.container{
+    max-width:1200px;
+    margin:50px auto;
+    padding:20px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.contact-info{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-info h2{
+    color:#1e293b;
+    margin-bottom:20px;
+}
+
+.contact-info p{
+    margin:15px 0;
+    color:#475569;
+    font-size:17px;
+}
+
+.contact-form{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-form h2{
+    margin-bottom:20px;
+    color:#1e293b;
+}
+
+.input-group{
+    margin-bottom:15px;
+}
+
+.input-group input,
+.input-group textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #d1d5db;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.input-group textarea{
+    resize:none;
+    height:120px;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:17px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+    .container{
+        grid-template-columns:1fr;
+    }
+
+    header h1{
+        font-size:35px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>📞 Contact MegaMall</h1>
+    <p>We're here to help you with shopping, events, and inquiries.</p>
+</header>
+
+<div class="container">
+
+    <div class="contact-info">
+        <h2>Contact Information</h2>
+
+        <p>📍 <strong>Address:</strong><br>
+        MegaMall Shopping Center,<br>
+        Main City Road, Maharashtra, India</p>
+
+        <p>📞 <strong>Phone:</strong><br>
+        +91 98765 43210</p>
+
+        <p>✉️ <strong>Email:</strong><br>
+        support@megamall.com</p>
+
+        <p>🕒 <strong>Mall Timings:</strong><br>
+        Monday - Sunday: 10:00 AM to 10:00 PM</p>
+    </div>
+
+    <div class="contact-form">
+        <h2>Send Us a Message</h2>
+
+        <form>
+            <div class="input-group">
+                <input type="text" placeholder="Your Name" required>
+            </div>
+
+            <div class="input-group">
+                <input type="email" placeholder="Your Email" required>
+            </div>
+
+            <div class="input-group">
+                <input type="tel" placeholder="Phone Number">
+            </div>
+
+            <div class="input-group">
+                <input type="text" placeholder="Subject">
+            </div>
+
+            <div class="input-group">
+                <textarea placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 MegaMall Shopping Center | Customer Support</p>
+</footer>
+
+</body>
+</html>

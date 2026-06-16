@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MegaMall - Products</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+header{
+    background:#1e293b;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+header p{
+    color:#cbd5e1;
+}
+
+.products{
+    max-width:1300px;
+    margin:40px auto;
+    padding:20px;
+}
+
+.products h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#1e293b;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.category{
+    display:inline-block;
+    background:#2563eb;
+    color:white;
+    padding:5px 12px;
+    border-radius:20px;
+    font-size:12px;
+    margin-bottom:10px;
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#111827;
+}
+
+.description{
+    color:#64748b;
+    margin-bottom:15px;
+}
+
+.price{
+    color:#16a34a;
+    font-size:24px;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+.rating{
+    color:orange;
+    margin-bottom:15px;
+}
+
+.btn{
+    width:100%;
+    border:none;
+    background:#111827;
+    color:white;
+    padding:12px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.btn:hover{
+    background:#2563eb;
+}
+
+footer{
+    background:#1e293b;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🛍 MegaMall Products</h1>
+    <p>Best Deals • Best Brands • Best Prices</p>
+</header>
+
+<section class="products">
+<h2>Featured Products</h2>
+
+<div class="product-grid">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800" alt="Shoes">
+        <div class="card-content">
+            <span class="category">Fashion</span>
+            <h3>Sports Running Shoes</h3>
+            <p class="description">Comfortable lightweight shoes for daily use.</p>
+            <div class="price">₹2,499</div>
+            <div class="rating">⭐⭐⭐⭐⭐</div>
+            <button class="btn">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800" alt="Watch">
+        <div class="card-content">
+            <span class="category">Electronics</span>
+            <h3>Smart Watch Pro</h3>
+            <p class="description">Track fitness, calls and notifications.</p>
+            <div class="price">₹4,999</div>
+            <div class="rating">⭐⭐⭐⭐⭐</div>
+            <button class="btn">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800" alt="Headphones">
+        <div class="card-content">
+            <span class="category">Audio</span>
+            <h3>Wireless Headphones</h3>
+            <p class="description">Premium sound quality with deep bass.</p>
+            <div class="price">₹3,499</div>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+            <button class="btn">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800" alt="Phone">
+        <div class="card-content">
+            <span class="category">Mobiles</span>
+            <h3>Smartphone X</h3>
+            <p class="description">Fast processor, powerful camera and battery.</p>
+            <div class="price">₹24,999</div>
+            <div class="rating">⭐⭐⭐⭐⭐</div>
+            <button class="btn">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=800" alt="T-Shirt">
+        <div class="card-content">
+            <span class="category">Clothing</span>
+            <h3>Premium T-Shirt</h3>
+            <p class="description">100% cotton comfortable casual wear.</p>
+            <div class="price">₹799</div>
+            <div class="rating">⭐⭐⭐⭐⭐</div>
+            <button class="btn">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=800" alt="Bag">
+        <div class="card-content">
+            <span class="category">Accessories</span>
+            <h3>Travel Backpack</h3>
+            <p class="description">Water-resistant stylish backpack.</p>
+            <div class="price">₹1,999</div>
+            <div class="rating">⭐⭐⭐⭐☆</div>
+            <button class="btn">Add to Cart</button>
+        </div>
+    </div>
+
+</div>
+</section>
+
+<footer>
+    <p>© 2026 MegaMall Shopping Center | Shop Smart, Live Better</p>
+</footer>
+
+</body>
+</html>

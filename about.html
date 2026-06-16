@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - ShopSphere Mall</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+header h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:20px;
+}
+
+.about-section{
+    max-width:1200px;
+    margin:60px auto;
+    padding:20px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:40px;
+    align-items:center;
+}
+
+.about-image{
+    flex:1;
+    min-width:300px;
+}
+
+.about-image img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.about-content{
+    flex:1;
+    min-width:300px;
+}
+
+.about-content h2{
+    color:#2563eb;
+    margin-bottom:20px;
+    font-size:35px;
+}
+
+.about-content p{
+    margin-bottom:15px;
+    font-size:17px;
+}
+
+.features{
+    background:white;
+    padding:60px 20px;
+}
+
+.features h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#1e293b;
+    font-size:36px;
+}
+
+.feature-grid{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.feature-card{
+    background:#f8fafc;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.feature-card:hover{
+    transform:translateY(-8px);
+}
+
+.feature-card h3{
+    margin:15px 0;
+    color:#2563eb;
+}
+
+.stats{
+    background:#2563eb;
+    color:white;
+    padding:60px 20px;
+}
+
+.stats-container{
+    max-width:1000px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:30px;
+    text-align:center;
+}
+
+.stat h2{
+    font-size:45px;
+}
+
+.stat p{
+    margin-top:10px;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:38px;
+    }
+
+    .about-content h2{
+        font-size:28px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>About ShopSphere</h1>
+    <p>Your Favorite Shopping Destination</p>
+</header>
+
+<section class="about-section">
+
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=1000" alt="Shopping Mall">
+    </div>
+
+    <div class="about-content">
+        <h2>Welcome to ShopSphere Mall</h2>
+
+        <p>
+            ShopSphere Mall is a modern shopping destination designed to bring together
+            fashion, technology, lifestyle, entertainment, and dining experiences under one roof.
+        </p>
+
+        <p>
+            Since our opening, we have focused on providing customers with a comfortable,
+            enjoyable, and exciting shopping experience. Our mall features leading brands,
+            exclusive collections, and a vibrant atmosphere for families and friends.
+        </p>
+
+        <p>
+            Whether you're looking for the latest fashion trends, premium electronics,
+            delicious food, or fun weekend activities, ShopSphere Mall has something for everyone.
+        </p>
+
+        <p>
+            Our mission is to create memorable experiences while offering quality products,
+            excellent service, and a welcoming environment for all visitors.
+        </p>
+    </div>
+
+</section>
+
+<section class="features">
+
+    <h2>Why Choose ShopSphere?</h2>
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+            <h3>🛍 Premium Brands</h3>
+            <p>Explore top national and international brands across multiple categories.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>🍔 Food Court</h3>
+            <p>Enjoy a variety of cuisines and dining experiences for every taste.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>🎬 Entertainment</h3>
+            <p>Movies, gaming zones, family attractions, and exciting events.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>🚗 Easy Parking</h3>
+            <p>Spacious and secure parking facilities for all visitors.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="stats">
+
+    <div class="stats-container">
+
+        <div class="stat">
+            <h2>150+</h2>
+            <p>Stores</p>
+        </div>
+
+        <div class="stat">
+            <h2>50K+</h2>
+            <p>Happy Customers</p>
+        </div>
+
+        <div class="stat">
+            <h2>20+</h2>
+            <p>Restaurants</p>
+        </div>
+
+        <div class="stat">
+            <h2>10+</h2>
+            <p>Years of Service</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 ShopSphere Mall | Discover • Shop • Enjoy</p>
+</footer>
+
+</body>
+</html>
